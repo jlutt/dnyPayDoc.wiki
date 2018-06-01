@@ -2,4 +2,4 @@
 * [统一下单接口](https://github.com/jlutt/dnyPayDoc/wiki/%E7%BB%9F%E4%B8%80%E4%B8%8B%E5%8D%95%E6%8E%A5%E5%8F%A3)
 * [关闭订单接口](https://github.com/jlutt/dnyPayDoc/wiki/%E5%85%B3%E9%97%AD%E8%AE%A2%E5%8D%95%E6%8E%A5%E5%8F%A3)
 * [申请退款接口](https://github.com/jlutt/dnyPayDoc/wiki/%E7%94%B3%E8%AF%B7%E9%80%80%E6%AC%BE%E6%8E%A5%E5%8F%A3)
-[支付结果通知](https://github.com/jlutt/dnyPayDoc/wiki/%E6%94%AF%E4%BB%98%E7%BB%93%E6%9E%9C%E9%80%9A%E7%9F%A5)
+* [支付结果通知](https://github.com/jlutt/dnyPayDoc/wiki/%E6%94%AF%E4%BB%98%E7%BB%93%E6%9E%9C%E9%80%9A%E7%9F%A5)
